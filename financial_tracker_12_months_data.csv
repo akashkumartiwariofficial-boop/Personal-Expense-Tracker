@@ -1,0 +1,181 @@
+date,amount,transaction_type,category,description
+2026-01-01,100000.0,income,Salary,Monthly Salary (Base + 0% Hike)
+2026-01-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-01-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-01-04,4314.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-01-05,6000.0,income,Side Income,Digital Content Dividends
+2026-01-07,16000.0,income,Side Income,Rental Property Share
+2026-01-08,24300.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-01-09,32400.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-01-10,3627.0,expense,Utilities,Electricity Bill
+2026-01-12,1373.0,expense,Utilities,Water Supply Bill
+2026-01-14,2325.0,expense,Transportation,Fuel & Commute Pass
+2026-01-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-01-20,3359.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-01-25,1440.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-01-28,1620.0,income,Investment Return,Portfolio Realized/Unrealized Gain (5%)
+2026-02-01,101000.0,income,Salary,Monthly Salary (Base + 1% Hike)
+2026-02-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-02-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-02-04,4428.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-02-05,6000.0,income,Side Income,Digital Content Dividends
+2026-02-07,16000.0,income,Side Income,Rental Property Share
+2026-02-08,24450.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-02-09,32600.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-02-10,3425.0,expense,Utilities,Electricity Bill
+2026-02-12,1575.0,expense,Utilities,Water Supply Bill
+2026-02-14,2442.0,expense,Transportation,Fuel & Commute Pass
+2026-02-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-02-20,3354.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-02-25,1352.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-02-28,6500.0,income,Investment Return,Portfolio Realized/Unrealized Gain (10%)
+2026-03-01,102000.0,income,Salary,Monthly Salary (Base + 2% Hike)
+2026-03-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-03-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-03-04,4958.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-03-05,6000.0,income,Side Income,Digital Content Dividends
+2026-03-07,16000.0,income,Side Income,Rental Property Share
+2026-03-08,24600.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-03-09,32800.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-03-10,3646.0,expense,Utilities,Electricity Bill
+2026-03-12,1354.0,expense,Utilities,Water Supply Bill
+2026-03-14,2858.0,expense,Transportation,Fuel & Commute Pass
+2026-03-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-03-20,2689.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-03-25,1602.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-03-28,3912.0,expense,Investment Return,Portfolio Market Correction Loss (-4%)
+2026-04-01,103000.0,income,Salary,Monthly Salary (Base + 3% Hike)
+2026-04-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-04-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-04-04,4232.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-04-05,6000.0,income,Side Income,Digital Content Dividends
+2026-04-07,16000.0,income,Side Income,Rental Property Share
+2026-04-08,24750.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-04-09,33000.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-04-10,3516.0,expense,Utilities,Electricity Bill
+2026-04-12,1484.0,expense,Utilities,Water Supply Bill
+2026-04-14,2330.0,expense,Transportation,Fuel & Commute Pass
+2026-04-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-04-20,2695.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-04-25,1411.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-04-28,39240.0,expense,Investment Return,Portfolio Market Correction Loss (-30%)
+2026-05-01,104000.0,income,Salary,Monthly Salary (Base + 4% Hike)
+2026-05-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-05-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-05-04,4717.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-05-05,6000.0,income,Side Income,Digital Content Dividends
+2026-05-07,16000.0,income,Side Income,Rental Property Share
+2026-05-08,24900.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-05-09,33200.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-05-10,3419.0,expense,Utilities,Electricity Bill
+2026-05-12,1581.0,expense,Utilities,Water Supply Bill
+2026-05-14,2327.0,expense,Transportation,Fuel & Commute Pass
+2026-05-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-05-20,3174.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-05-25,1401.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-05-28,21320.0,expense,Investment Return,Portfolio Market Correction Loss (-13%)
+2026-06-01,105000.0,income,Salary,Monthly Salary (Base + 5% Hike)
+2026-06-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-06-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-06-04,4865.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-06-05,6000.0,income,Side Income,Digital Content Dividends
+2026-06-07,16000.0,income,Side Income,Rental Property Share
+2026-06-08,25050.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-06-09,33400.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-06-10,3666.0,expense,Utilities,Electricity Bill
+2026-06-12,1334.0,expense,Utilities,Water Supply Bill
+2026-06-14,2858.0,expense,Transportation,Fuel & Commute Pass
+2026-06-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-06-20,3029.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-06-25,1412.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-06-28,78960.0,income,Investment Return,Portfolio Realized/Unrealized Gain (40%)
+2026-07-01,106000.0,income,Salary,Monthly Salary (Base + 6% Hike)
+2026-07-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-07-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-07-04,4803.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-07-05,6000.0,income,Side Income,Digital Content Dividends
+2026-07-07,16000.0,income,Side Income,Rental Property Share
+2026-07-08,25200.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-07-09,33600.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-07-10,3529.0,expense,Utilities,Electricity Bill
+2026-07-12,1471.0,expense,Utilities,Water Supply Bill
+2026-07-14,2584.0,expense,Transportation,Fuel & Commute Pass
+2026-07-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-07-20,3428.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-07-25,1745.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-07-28,11550.0,income,Investment Return,Portfolio Realized/Unrealized Gain (5%)
+2026-08-01,107000.0,income,Salary,Monthly Salary (Base + 7% Hike)
+2026-08-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-08-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-08-04,4977.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-08-05,6000.0,income,Side Income,Digital Content Dividends
+2026-08-07,16000.0,income,Side Income,Rental Property Share
+2026-08-08,25350.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-08-09,33800.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-08-10,3303.0,expense,Utilities,Electricity Bill
+2026-08-12,1697.0,expense,Utilities,Water Supply Bill
+2026-08-14,2463.0,expense,Transportation,Fuel & Commute Pass
+2026-08-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-08-20,3314.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-08-25,1516.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-08-28,26480.0,income,Investment Return,Portfolio Realized/Unrealized Gain (10%)
+2026-09-01,108000.0,income,Salary,Monthly Salary (Base + 8% Hike)
+2026-09-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-09-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-09-04,4484.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-09-05,6000.0,income,Side Income,Digital Content Dividends
+2026-09-07,16000.0,income,Side Income,Rental Property Share
+2026-09-08,25500.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-09-09,34000.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-09-10,3474.0,expense,Utilities,Electricity Bill
+2026-09-12,1526.0,expense,Utilities,Water Supply Bill
+2026-09-14,2459.0,expense,Transportation,Fuel & Commute Pass
+2026-09-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-09-20,2820.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-09-25,1790.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-09-28,11952.0,expense,Investment Return,Portfolio Market Correction Loss (-4%)
+2026-10-01,109000.0,income,Salary,Monthly Salary (Base + 9% Hike)
+2026-10-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-10-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-10-04,4544.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-10-05,6000.0,income,Side Income,Digital Content Dividends
+2026-10-07,16000.0,income,Side Income,Rental Property Share
+2026-10-08,25650.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-10-09,34200.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-10-10,3690.0,expense,Utilities,Electricity Bill
+2026-10-12,1310.0,expense,Utilities,Water Supply Bill
+2026-10-14,2404.0,expense,Transportation,Fuel & Commute Pass
+2026-10-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-10-20,2694.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-10-25,1494.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-10-28,99900.0,expense,Investment Return,Portfolio Market Correction Loss (-30%)
+2026-11-01,110000.0,income,Salary,Monthly Salary (Base + 10% Hike)
+2026-11-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-11-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-11-04,4567.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-11-05,6000.0,income,Side Income,Digital Content Dividends
+2026-11-07,16000.0,income,Side Income,Rental Property Share
+2026-11-08,25800.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-11-09,34400.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-11-10,3349.0,expense,Utilities,Electricity Bill
+2026-11-12,1651.0,expense,Utilities,Water Supply Bill
+2026-11-14,2652.0,expense,Transportation,Fuel & Commute Pass
+2026-11-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-11-20,3218.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-11-25,1435.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-11-28,47762.0,expense,Investment Return,Portfolio Market Correction Loss (-13%)
+2026-12-01,111000.0,income,Salary,Monthly Salary (Base + 11% Hike)
+2026-12-02,18000.0,expense,Housing,Apartment Rent Payment
+2026-12-03,40000.0,income,Side Income,Freelance Consulting Retainer
+2026-12-04,4244.0,expense,Groceries,Monthly Supermarket Essentials & Supplies
+2026-12-05,6000.0,income,Side Income,Digital Content Dividends
+2026-12-07,16000.0,income,Side Income,Rental Property Share
+2026-12-08,25950.0,expense,Savings,Automated Transfer to Emergency Savings Fund
+2026-12-09,34600.0,expense,Investment,Monthly Equity & Mutual Fund Contribution
+2026-12-10,3713.0,expense,Utilities,Electricity Bill
+2026-12-12,1287.0,expense,Utilities,Water Supply Bill
+2026-12-14,2770.0,expense,Transportation,Fuel & Commute Pass
+2026-12-15,20000.0,expense,Credit Card,Monthly Credit Card Statement Settlement
+2026-12-20,3149.0,expense,Dining Out,Weekend Restaurants & Swiggy/Zomato
+2026-12-25,1363.0,expense,Entertainment,OTT Subscriptions & Movie Tickets
+2026-12-28,160800.0,income,Investment Return,Portfolio Realized/Unrealized Gain (40%)
