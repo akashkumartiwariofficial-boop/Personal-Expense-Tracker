@@ -343,3 +343,14 @@ The project combines database management, transaction handling, financial analyt
 
 
 WEB LINK = https://personal-expense-trackergit-yl3zayqb3abdugdmcmgwut.streamlit.app/
+
+
+<img width="1802" height="850" alt="image" src="https://github.com/user-attachments/assets/11311fce-4af0-4a54-9c82-e73b6efa8b44" />
+<img width="1915" height="897" alt="image" src="https://github.com/user-attachments/assets/c43fa78b-e7eb-4a14-b63b-e7079b1457fd" />
+<img width="1887" height="892" alt="image" src="https://github.com/user-attachments/assets/a00dc49a-86b7-4cd2-9b97-761cd4594771" />
+<img width="1907" height="897" alt="image" src="https://github.com/user-attachments/assets/68a6eb14-edc0-4397-aadb-2f338912ee84" />
+<img width="1906" height="892" alt="image" src="https://github.com/user-attachments/assets/3fc6f1db-0bd3-4749-9c6b-65686a53e342" />
+
+
+
+
