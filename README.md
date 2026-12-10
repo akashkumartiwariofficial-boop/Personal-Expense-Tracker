@@ -22,7 +22,7 @@ The Personal Expense Tracker project is divided into five major roles. Each team
 ### 1. Database and CSV Management
 
 **Team Member:** Akash Kumar  
-**Email:** akash_us2604cdh08@iitp.ac.in
+**Email:** 2604cdh08@iitp.ac.in
 
 **Main Responsibility:** Design and manage the database and CSV operations for the application.
 
@@ -42,7 +42,7 @@ The Personal Expense Tracker project is divided into five major roles. Each team
 ### 2. Transaction Management
 
 **Team Member:** Akash Kumar  
-**Email:** akash_us2603cdh07@iitp.ac.in
+**Email:** 2603cdh07@iitp.ac.in
 
 **Main Responsibility:** Build the part of the application through which users manage their income and expenses.
 
@@ -62,7 +62,7 @@ The Personal Expense Tracker project is divided into five major roles. Each team
 ### 3. Data Analytics and Visualization
 
 **Team Member:** Aman Kumar  
-**Email:** aman_us2603cdh09@iitp.ac.in
+**Email:** 2603cdh09@iitp.ac.in
 
 **Main Responsibility:** Turn transaction records into meaningful financial information.
 
@@ -83,7 +83,7 @@ The Personal Expense Tracker project is divided into five major roles. Each team
 ### 4. Budget Management
 
 **Team Member:** Amarjit Kumar  
-**Email:** amarjit_us2604aih45@iitp.ac.in
+**Email:** 2604aih45@iitp.ac.in
 
 **Main Responsibility:** Allow users to plan budgets and track whether they are overspending.
 
@@ -104,7 +104,7 @@ The Personal Expense Tracker project is divided into five major roles. Each team
 ### 5. Dashboard, Integration and Testing
 
 **Team Member:** Akash Kumar  
-**Email:** akash_us2604aih05@iitp.ac.in
+**Email:** 2604aih05@iitp.ac.in
 
 **Main Responsibility:** Bring the modules together into one usable web application.
 
