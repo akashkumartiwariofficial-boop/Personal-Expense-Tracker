@@ -1,0 +1,1001 @@
+﻿date,type,amount,category,payment_method,description
+2026-01-01,Income,1032.73,Freelance,Cash,Design work
+2026-01-01,Expense,276.69,Health,Credit Card,Medicine
+2026-01-01,Income,20010.25,Allowance,Cash,Monthly allowance
+2026-01-02,Expense,2541.86,Food,UPI,Snacks
+2026-01-02,Expense,918.64,Food,Debit Card,Snacks
+2026-01-02,Expense,715.26,Bills,Cash,Electricity bill
+2026-01-02,Expense,506.18,Travel,Debit Card,Cab fare
+2026-01-03,Income,10094.8,Bonus,UPI,Festival bonus
+2026-01-03,Expense,294.76,Transport,UPI,Train fare
+2026-01-03,Expense,1844.09,Entertainment,Credit Card,Games
+2026-01-03,Expense,99.56,Entertainment,Credit Card,Movie
+2026-01-03,Expense,540.69,Rent,Debit Card,Room rent
+2026-01-03,Expense,325.78,Education,Cash,Course fee
+2026-01-04,Expense,741.64,Transport,Cash,Auto fare
+2026-01-04,Expense,935.18,Travel,Cash,Trip expense
+2026-01-05,Expense,215.56,Shopping,Bank Transfer,Online purchase
+2026-01-07,Expense,1813.24,Groceries,Credit Card,Milk and bread
+2026-01-08,Expense,316.47,Food,Credit Card,Snacks
+2026-01-08,Income,5024.11,Bonus,Bank Transfer,Festival bonus
+2026-01-08,Expense,62.25,Food,Cash,Snacks
+2026-01-08,Expense,1831.21,Travel,Credit Card,Hotel booking
+2026-01-09,Expense,4002.75,Bills,Bank Transfer,Mobile recharge
+2026-01-10,Income,20003.76,Bonus,Debit Card,Festival bonus
+2026-01-10,Expense,1831.71,Rent,Cash,Room rent
+2026-01-10,Income,2572.38,Freelance,Cash,Project payment
+2026-01-10,Expense,57.98,Rent,UPI,Room rent
+2026-01-10,Expense,1825.59,Rent,Bank Transfer,Monthly rent
+2026-01-11,Expense,4003.48,Travel,Credit Card,Trip expense
+2026-01-13,Income,1053.93,Freelance,UPI,Project payment
+2026-01-13,Expense,114.51,Groceries,UPI,Milk and bread
+2026-01-13,Expense,494.53,Shopping,Bank Transfer,Personal items
+2026-01-13,Income,20077.09,Gift,Debit Card,Family gift
+2026-01-14,Expense,312.18,Groceries,Debit Card,Milk and bread
+2026-01-14,Expense,738.1,Health,Bank Transfer,Checkup
+2026-01-14,Expense,182.02,Health,UPI,Checkup
+2026-01-15,Expense,337.59,Health,Bank Transfer,Medicine
+2026-01-15,Expense,4044.75,Rent,Debit Card,Room rent
+2026-01-15,Expense,331.09,Entertainment,Bank Transfer,Subscription
+2026-01-15,Expense,4021.51,Entertainment,UPI,Movie
+2026-01-16,Expense,466.63,Shopping,Cash,Online purchase
+2026-01-16,Income,2509.84,Other Income,UPI,Refund received
+2026-01-17,Expense,493.57,Education,Debit Card,Stationery
+2026-01-17,Expense,279.86,Groceries,UPI,Monthly groceries
+2026-01-17,Expense,233.05,Shopping,UPI,Clothes
+2026-01-18,Expense,324.64,Food,Bank Transfer,Snacks
+2026-01-18,Expense,4032.39,Education,Credit Card,Stationery
+2026-01-19,Expense,288.16,Entertainment,Debit Card,Movie
+2026-01-19,Expense,123.01,Rent,Cash,Monthly rent
+2026-01-19,Income,2566.55,Freelance,Credit Card,Project payment
+2026-01-19,Expense,478.16,Health,Debit Card,Pharmacy
+2026-01-20,Expense,537.85,Bills,Cash,Internet bill
+2026-01-20,Expense,4037.25,Transport,UPI,Auto fare
+2026-01-20,Income,15037.67,Bonus,Cash,Festival bonus
+2026-01-21,Expense,96.33,Education,Credit Card,Books
+2026-01-21,Income,10035.35,Other Income,Debit Card,Cashback
+2026-01-21,Expense,1233.83,Groceries,Bank Transfer,Vegetables
+2026-01-21,Expense,164.84,Travel,Credit Card,Cab fare
+2026-01-21,Expense,1246.84,Health,UPI,Checkup
+2026-01-22,Income,15070.88,Bonus,Credit Card,Performance bonus
+2026-01-22,Expense,231.94,Groceries,Bank Transfer,Milk and bread
+2026-01-22,Expense,158.5,Entertainment,Cash,Games
+2026-01-23,Expense,155.11,Health,Credit Card,Medicine
+2026-01-23,Expense,512.05,Shopping,Credit Card,Personal items
+2026-01-23,Expense,721.02,Bills,Bank Transfer,Mobile recharge
+2026-01-23,Expense,2542.79,Groceries,Debit Card,Milk and bread
+2026-01-24,Expense,4031.69,Groceries,Bank Transfer,Monthly groceries
+2026-01-24,Expense,83.85,Shopping,Debit Card,Clothes
+2026-01-25,Expense,323.13,Education,Cash,Stationery
+2026-01-25,Expense,1807.11,Bills,UPI,Electricity bill
+2026-01-26,Expense,4021.6,Food,Debit Card,Dinner
+2026-01-26,Expense,252.1,Entertainment,Credit Card,Movie
+2026-01-26,Expense,107.27,Entertainment,Debit Card,Movie
+2026-01-27,Expense,934.91,Entertainment,UPI,Subscription
+2026-01-28,Expense,458.1,Rent,Bank Transfer,Monthly rent
+2026-01-28,Expense,191.05,Bills,UPI,Internet bill
+2026-01-29,Expense,4013.22,Groceries,UPI,Milk and bread
+2026-01-29,Expense,300.38,Travel,Bank Transfer,Cab fare
+2026-01-29,Expense,939.37,Education,Bank Transfer,Books
+2026-01-30,Expense,97.3,Food,UPI,Dinner
+2026-01-30,Expense,2538.8,Health,Credit Card,Pharmacy
+2026-01-30,Expense,302.92,Bills,UPI,Internet bill
+2026-01-31,Expense,251.45,Education,Credit Card,Stationery
+2026-01-31,Expense,4037.55,Food,Credit Card,Snacks
+2026-01-31,Expense,239.48,Shopping,UPI,Clothes
+2026-01-31,Expense,72.04,Groceries,Credit Card,Vegetables
+2026-02-01,Expense,72.45,Shopping,Debit Card,Personal items
+2026-02-02,Expense,539.25,Rent,Debit Card,Room rent
+2026-02-02,Income,5065.55,Salary,Credit Card,Part-time salary
+2026-02-03,Expense,128.85,Groceries,Bank Transfer,Monthly groceries
+2026-02-03,Expense,1228.65,Rent,UPI,Monthly rent
+2026-02-04,Expense,2534.72,Groceries,Credit Card,Vegetables
+2026-02-04,Expense,165.02,Education,UPI,Books
+2026-02-05,Expense,1210.56,Rent,Debit Card,Monthly rent
+2026-02-05,Expense,128.59,Transport,Cash,Auto fare
+2026-02-06,Expense,345.8,Entertainment,Bank Transfer,Games
+2026-02-07,Expense,913.18,Food,Debit Card,Dinner
+2026-02-08,Expense,933.79,Transport,Bank Transfer,Train fare
+2026-02-08,Expense,2519.07,Health,Cash,Checkup
+2026-02-09,Expense,1825.91,Bills,UPI,Electricity bill
+2026-02-09,Expense,278.47,Travel,Bank Transfer,Hotel booking
+2026-02-09,Income,7562.53,Other Income,Bank Transfer,Refund received
+2026-02-09,Expense,714.51,Transport,Bank Transfer,Bus fare
+2026-02-10,Expense,1832.22,Groceries,UPI,Monthly groceries
+2026-02-10,Income,15074.67,Allowance,Bank Transfer,Monthly allowance
+2026-02-11,Income,10032.13,Other Income,UPI,Refund received
+2026-02-11,Expense,911.41,Food,Credit Card,Snacks
+2026-02-11,Expense,938.53,Rent,UPI,Monthly rent
+2026-02-12,Income,5064.19,Allowance,Cash,Weekly allowance
+2026-02-15,Income,10047.3,Allowance,UPI,Weekly allowance
+2026-02-15,Expense,948.43,Groceries,Cash,Vegetables
+2026-02-15,Income,20061.07,Salary,UPI,Monthly salary
+2026-02-16,Expense,2542.17,Groceries,Debit Card,Monthly groceries
+2026-02-16,Expense,518.85,Food,Credit Card,Breakfast
+2026-02-16,Expense,703.26,Shopping,Debit Card,Online purchase
+2026-02-16,Expense,203.5,Health,Credit Card,Pharmacy
+2026-02-17,Expense,518.16,Shopping,UPI,Personal items
+2026-02-17,Expense,260.31,Travel,Debit Card,Cab fare
+2026-02-17,Expense,108.43,Food,Credit Card,Lunch
+2026-02-17,Income,5001.51,Other Income,Debit Card,Cashback
+2026-02-18,Expense,702.49,Education,Bank Transfer,Stationery
+2026-02-18,Expense,126.43,Health,Cash,Checkup
+2026-02-18,Expense,176.51,Food,UPI,Snacks
+2026-02-18,Income,1087.31,Allowance,Cash,Weekly allowance
+2026-02-18,Expense,185.34,Shopping,Bank Transfer,Clothes
+2026-02-19,Expense,80.7,Food,Debit Card,Dinner
+2026-02-19,Expense,1218.71,Transport,Cash,Fuel
+2026-02-19,Expense,239.0,Education,UPI,Books
+2026-02-20,Expense,930.42,Transport,Bank Transfer,Train fare
+2026-02-20,Expense,229.37,Health,Debit Card,Pharmacy
+2026-02-20,Income,1022.89,Gift,UPI,Birthday gift
+2026-02-22,Expense,89.06,Food,Debit Card,Dinner
+2026-02-22,Expense,203.26,Health,Credit Card,Checkup
+2026-02-22,Expense,948.95,Entertainment,Debit Card,Games
+2026-02-23,Expense,271.68,Transport,UPI,Fuel
+2026-02-23,Expense,4028.98,Entertainment,Credit Card,Movie
+2026-02-23,Expense,132.39,Health,Credit Card,Medicine
+2026-02-24,Expense,934.36,Transport,Cash,Train fare
+2026-02-25,Expense,508.12,Groceries,Credit Card,Monthly groceries
+2026-02-25,Expense,715.37,Shopping,Cash,Online purchase
+2026-02-25,Expense,1236.95,Transport,Bank Transfer,Fuel
+2026-02-26,Expense,105.45,Education,Cash,Books
+2026-02-26,Expense,126.87,Travel,Cash,Trip expense
+2026-02-26,Expense,512.1,Groceries,Debit Card,Vegetables
+2026-02-27,Expense,4018.33,Food,UPI,Breakfast
+2026-02-27,Expense,282.75,Transport,Cash,Auto fare
+2026-02-27,Income,4087.77,Allowance,Debit Card,Weekly allowance
+2026-02-27,Expense,1234.08,Groceries,Bank Transfer,Milk and bread
+2026-02-28,Expense,1829.27,Groceries,UPI,Monthly groceries
+2026-02-28,Expense,221.34,Transport,Cash,Bus fare
+2026-03-01,Expense,320.26,Groceries,Bank Transfer,Monthly groceries
+2026-03-01,Expense,95.92,Groceries,Cash,Vegetables
+2026-03-01,Expense,86.47,Groceries,Debit Card,Monthly groceries
+2026-03-02,Expense,2528.48,Bills,UPI,Mobile recharge
+2026-03-02,Expense,4043.34,Groceries,Bank Transfer,Vegetables
+2026-03-02,Expense,469.07,Bills,Debit Card,Internet bill
+2026-03-02,Expense,261.21,Rent,Cash,Monthly rent
+2026-03-02,Expense,88.08,Travel,Debit Card,Hotel booking
+2026-03-02,Expense,316.65,Health,Debit Card,Checkup
+2026-03-03,Income,2581.38,Salary,Bank Transfer,Part-time salary
+2026-03-03,Expense,2539.72,Transport,UPI,Bus fare
+2026-03-03,Expense,162.69,Travel,Bank Transfer,Cab fare
+2026-03-03,Expense,700.24,Education,Cash,Course fee
+2026-03-04,Expense,326.29,Food,Credit Card,Breakfast
+2026-03-05,Expense,1810.61,Shopping,UPI,Online purchase
+2026-03-06,Expense,529.17,Groceries,Debit Card,Milk and bread
+2026-03-06,Income,10002.68,Other Income,Cash,Refund received
+2026-03-06,Income,25013.94,Gift,UPI,Family gift
+2026-03-06,Expense,291.29,Shopping,Cash,Online purchase
+2026-03-06,Expense,460.89,Transport,Bank Transfer,Train fare
+2026-03-06,Expense,97.67,Travel,Bank Transfer,Hotel booking
+2026-03-06,Expense,115.61,Bills,Bank Transfer,Internet bill
+2026-03-06,Expense,1219.97,Education,Cash,Stationery
+2026-03-06,Income,1089.47,Freelance,Bank Transfer,Project payment
+2026-03-06,Expense,1807.47,Entertainment,Bank Transfer,Movie
+2026-03-07,Expense,172.51,Entertainment,UPI,Movie
+2026-03-07,Expense,478.72,Travel,Debit Card,Trip expense
+2026-03-07,Expense,226.56,Shopping,Bank Transfer,Online purchase
+2026-03-07,Income,25044.43,Freelance,Cash,Project payment
+2026-03-07,Expense,315.94,Transport,Bank Transfer,Fuel
+2026-03-07,Expense,2523.86,Groceries,Bank Transfer,Vegetables
+2026-03-07,Expense,463.53,Health,UPI,Pharmacy
+2026-03-07,Expense,1226.44,Bills,Bank Transfer,Electricity bill
+2026-03-08,Expense,931.03,Education,Credit Card,Stationery
+2026-03-08,Expense,2540.68,Education,Debit Card,Course fee
+2026-03-08,Expense,258.64,Food,UPI,Breakfast
+2026-03-09,Expense,2548.96,Travel,Bank Transfer,Trip expense
+2026-03-09,Expense,113.44,Entertainment,Cash,Movie
+2026-03-09,Expense,906.06,Travel,Bank Transfer,Cab fare
+2026-03-09,Expense,104.67,Food,Bank Transfer,Dinner
+2026-03-09,Expense,218.18,Shopping,Debit Card,Online purchase
+2026-03-10,Expense,714.5,Rent,Cash,Monthly rent
+2026-03-10,Expense,468.52,Travel,Debit Card,Cab fare
+2026-03-10,Expense,4035.24,Bills,UPI,Electricity bill
+2026-03-10,Expense,724.67,Rent,Cash,Monthly rent
+2026-03-10,Income,4053.94,Bonus,UPI,Performance bonus
+2026-03-11,Expense,4038.32,Transport,Credit Card,Train fare
+2026-03-11,Expense,233.4,Education,Cash,Stationery
+2026-03-11,Expense,133.3,Entertainment,Cash,Games
+2026-03-12,Expense,334.44,Transport,Credit Card,Auto fare
+2026-03-12,Income,20034.05,Allowance,UPI,Weekly allowance
+2026-03-12,Income,25011.3,Salary,Debit Card,Part-time salary
+2026-03-12,Expense,185.19,Shopping,Debit Card,Online purchase
+2026-03-12,Expense,1212.35,Food,UPI,Dinner
+2026-03-13,Income,4033.19,Other Income,Cash,Cashback
+2026-03-13,Expense,84.84,Food,Bank Transfer,Breakfast
+2026-03-13,Income,5066.14,Salary,Bank Transfer,Monthly salary
+2026-03-13,Expense,2533.47,Travel,Cash,Trip expense
+2026-03-13,Expense,516.34,Transport,Bank Transfer,Bus fare
+2026-03-13,Expense,223.77,Entertainment,Bank Transfer,Movie
+2026-03-13,Expense,237.58,Entertainment,Cash,Movie
+2026-03-14,Expense,323.52,Transport,Bank Transfer,Fuel
+2026-03-14,Expense,2511.82,Rent,Debit Card,Monthly rent
+2026-03-14,Expense,234.56,Health,UPI,Medicine
+2026-03-15,Expense,308.14,Food,UPI,Breakfast
+2026-03-15,Income,10036.57,Freelance,UPI,Project payment
+2026-03-15,Expense,4047.84,Food,Cash,Dinner
+2026-03-16,Expense,277.4,Groceries,Bank Transfer,Milk and bread
+2026-03-16,Income,7547.82,Gift,Cash,Birthday gift
+2026-03-17,Expense,190.91,Rent,Debit Card,Room rent
+2026-03-17,Expense,938.3,Health,UPI,Pharmacy
+2026-03-17,Expense,232.91,Entertainment,UPI,Games
+2026-03-17,Expense,101.81,Bills,Cash,Internet bill
+2026-03-17,Expense,66.72,Travel,Credit Card,Cab fare
+2026-03-17,Expense,740.34,Food,Cash,Breakfast
+2026-03-18,Income,1045.0,Bonus,Debit Card,Performance bonus
+2026-03-18,Expense,907.06,Travel,Debit Card,Cab fare
+2026-03-19,Expense,253.89,Education,Credit Card,Books
+2026-03-19,Expense,93.79,Education,Cash,Stationery
+2026-03-20,Expense,107.01,Bills,Debit Card,Electricity bill
+2026-03-20,Expense,275.99,Shopping,Credit Card,Clothes
+2026-03-20,Income,4058.34,Other Income,Credit Card,Refund received
+2026-03-20,Income,10086.56,Salary,Bank Transfer,Monthly salary
+2026-03-21,Income,5078.9,Bonus,UPI,Performance bonus
+2026-03-21,Expense,1219.71,Travel,Credit Card,Cab fare
+2026-03-21,Expense,291.58,Food,Debit Card,Breakfast
+2026-03-23,Expense,1819.41,Education,UPI,Stationery
+2026-03-23,Expense,471.95,Travel,Debit Card,Cab fare
+2026-03-23,Expense,191.47,Bills,Credit Card,Electricity bill
+2026-03-24,Expense,160.74,Food,Credit Card,Snacks
+2026-03-26,Expense,1826.22,Shopping,Cash,Personal items
+2026-03-26,Expense,241.25,Bills,Cash,Mobile recharge
+2026-03-26,Expense,1236.78,Transport,Bank Transfer,Bus fare
+2026-03-27,Expense,1223.09,Groceries,Credit Card,Milk and bread
+2026-03-27,Expense,905.62,Food,Credit Card,Breakfast
+2026-03-27,Income,4070.68,Allowance,Credit Card,Monthly allowance
+2026-03-27,Expense,715.06,Education,Credit Card,Books
+2026-03-27,Expense,2535.83,Bills,Bank Transfer,Mobile recharge
+2026-03-29,Expense,4035.1,Health,UPI,Checkup
+2026-03-29,Expense,103.02,Entertainment,Debit Card,Games
+2026-03-30,Expense,56.88,Groceries,Cash,Milk and bread
+2026-03-31,Income,25097.98,Allowance,Bank Transfer,Monthly allowance
+2026-03-31,Expense,2522.44,Transport,Debit Card,Bus fare
+2026-03-31,Expense,309.07,Transport,UPI,Fuel
+2026-04-01,Income,20097.99,Freelance,Cash,Design work
+2026-04-01,Expense,1804.47,Education,UPI,Stationery
+2026-04-02,Expense,2520.21,Rent,Credit Card,Room rent
+2026-04-02,Income,7508.65,Other Income,UPI,Cashback
+2026-04-03,Expense,4036.48,Entertainment,Debit Card,Subscription
+2026-04-03,Expense,88.13,Health,Bank Transfer,Checkup
+2026-04-04,Expense,2511.25,Food,Credit Card,Lunch
+2026-04-05,Expense,218.26,Entertainment,Cash,Movie
+2026-04-07,Expense,4002.18,Education,Credit Card,Stationery
+2026-04-07,Income,7598.98,Freelance,UPI,Project payment
+2026-04-07,Expense,92.42,Shopping,Debit Card,Personal items
+2026-04-07,Expense,700.11,Education,Credit Card,Stationery
+2026-04-08,Income,5024.49,Freelance,Cash,Project payment
+2026-04-08,Expense,460.85,Groceries,Debit Card,Milk and bread
+2026-04-08,Expense,343.01,Bills,Bank Transfer,Electricity bill
+2026-04-08,Expense,2511.27,Health,Debit Card,Medicine
+2026-04-09,Income,7597.13,Allowance,Cash,Monthly allowance
+2026-04-10,Expense,87.02,Education,Cash,Course fee
+2026-04-10,Expense,506.77,Food,Credit Card,Snacks
+2026-04-10,Expense,144.53,Health,Bank Transfer,Checkup
+2026-04-11,Expense,1226.91,Transport,Bank Transfer,Bus fare
+2026-04-11,Income,25001.72,Other Income,Debit Card,Refund received
+2026-04-12,Expense,910.95,Shopping,Bank Transfer,Clothes
+2026-04-12,Expense,1226.91,Education,Cash,Course fee
+2026-04-12,Expense,336.03,Transport,UPI,Bus fare
+2026-04-12,Income,15086.06,Other Income,Credit Card,Cashback
+2026-04-13,Expense,79.73,Education,Credit Card,Course fee
+2026-04-13,Expense,734.02,Education,Bank Transfer,Books
+2026-04-13,Expense,143.01,Rent,Credit Card,Monthly rent
+2026-04-13,Income,15023.2,Allowance,Bank Transfer,Weekly allowance
+2026-04-14,Expense,1807.7,Entertainment,UPI,Games
+2026-04-14,Expense,146.33,Transport,Bank Transfer,Bus fare
+2026-04-14,Expense,1228.69,Transport,UPI,Auto fare
+2026-04-15,Expense,4044.47,Rent,UPI,Room rent
+2026-04-15,Expense,323.9,Travel,UPI,Hotel booking
+2026-04-16,Income,4065.5,Allowance,Cash,Monthly allowance
+2026-04-17,Expense,702.12,Bills,Debit Card,Electricity bill
+2026-04-17,Income,20094.61,Freelance,Cash,Design work
+2026-04-18,Income,20066.6,Salary,UPI,Monthly salary
+2026-04-18,Expense,1221.09,Shopping,Debit Card,Clothes
+2026-04-19,Expense,941.2,Bills,UPI,Electricity bill
+2026-04-19,Expense,183.42,Rent,Debit Card,Room rent
+2026-04-19,Expense,942.7,Shopping,Cash,Personal items
+2026-04-21,Income,4015.61,Allowance,Cash,Monthly allowance
+2026-04-21,Expense,252.36,Health,Cash,Medicine
+2026-04-21,Income,25029.0,Bonus,Cash,Performance bonus
+2026-04-21,Expense,125.9,Transport,Credit Card,Auto fare
+2026-04-22,Income,4072.76,Salary,UPI,Monthly salary
+2026-04-23,Expense,323.75,Shopping,Debit Card,Personal items
+2026-04-23,Expense,2523.92,Health,Bank Transfer,Checkup
+2026-04-24,Expense,314.95,Health,UPI,Medicine
+2026-04-24,Expense,101.99,Education,Cash,Books
+2026-04-24,Expense,2521.78,Rent,Cash,Monthly rent
+2026-04-24,Expense,2538.38,Food,Cash,Dinner
+2026-04-24,Expense,1823.42,Shopping,Bank Transfer,Clothes
+2026-04-25,Expense,116.05,Food,Credit Card,Breakfast
+2026-04-25,Expense,2527.56,Health,UPI,Checkup
+2026-04-25,Expense,73.52,Transport,Cash,Train fare
+2026-04-26,Expense,117.38,Groceries,UPI,Vegetables
+2026-04-26,Income,10008.06,Gift,Bank Transfer,Family gift
+2026-04-26,Expense,945.32,Food,Cash,Lunch
+2026-04-26,Expense,340.15,Rent,UPI,Room rent
+2026-04-26,Expense,89.87,Groceries,Bank Transfer,Monthly groceries
+2026-04-26,Income,4090.75,Other Income,Cash,Cashback
+2026-04-27,Expense,329.19,Education,UPI,Course fee
+2026-04-27,Income,4084.98,Salary,UPI,Part-time salary
+2026-04-27,Expense,918.1,Travel,UPI,Cab fare
+2026-04-27,Income,2595.86,Bonus,UPI,Performance bonus
+2026-04-27,Expense,1841.87,Education,Bank Transfer,Course fee
+2026-04-28,Expense,4038.17,Groceries,UPI,Milk and bread
+2026-04-28,Expense,85.53,Health,Debit Card,Checkup
+2026-04-28,Income,5093.86,Bonus,Credit Card,Performance bonus
+2026-04-28,Expense,496.74,Health,Bank Transfer,Pharmacy
+2026-04-29,Expense,126.26,Education,Bank Transfer,Course fee
+2026-04-29,Income,2553.17,Other Income,Credit Card,Cashback
+2026-04-30,Expense,724.76,Rent,Debit Card,Monthly rent
+2026-04-30,Expense,2548.91,Education,Credit Card,Stationery
+2026-05-01,Expense,98.73,Groceries,Credit Card,Vegetables
+2026-05-01,Expense,1215.39,Education,UPI,Stationery
+2026-05-01,Expense,518.26,Shopping,UPI,Clothes
+2026-05-02,Expense,113.88,Health,Cash,Medicine
+2026-05-02,Expense,178.86,Rent,UPI,Monthly rent
+2026-05-02,Income,25025.96,Salary,Bank Transfer,Part-time salary
+2026-05-02,Expense,278.25,Shopping,UPI,Personal items
+2026-05-03,Income,10064.8,Bonus,Debit Card,Festival bonus
+2026-05-03,Income,1037.1,Allowance,UPI,Weekly allowance
+2026-05-03,Expense,163.6,Groceries,Debit Card,Vegetables
+2026-05-03,Expense,1815.62,Education,Cash,Stationery
+2026-05-04,Expense,329.3,Food,UPI,Dinner
+2026-05-04,Expense,323.63,Bills,UPI,Electricity bill
+2026-05-04,Expense,1834.63,Health,UPI,Checkup
+2026-05-04,Expense,533.68,Bills,Credit Card,Mobile recharge
+2026-05-05,Income,15071.79,Other Income,UPI,Cashback
+2026-05-05,Expense,267.7,Transport,UPI,Auto fare
+2026-05-05,Expense,916.14,Bills,Credit Card,Internet bill
+2026-05-06,Expense,165.39,Shopping,UPI,Online purchase
+2026-05-06,Income,4094.92,Salary,Debit Card,Monthly salary
+2026-05-07,Income,5028.89,Freelance,Credit Card,Design work
+2026-05-07,Expense,195.38,Rent,UPI,Monthly rent
+2026-05-07,Expense,4014.32,Travel,Debit Card,Cab fare
+2026-05-08,Income,7572.96,Salary,Credit Card,Part-time salary
+2026-05-08,Expense,1238.89,Groceries,Cash,Milk and bread
+2026-05-08,Income,7508.52,Salary,Bank Transfer,Monthly salary
+2026-05-08,Income,2522.35,Other Income,Debit Card,Cashback
+2026-05-08,Income,15078.38,Salary,UPI,Part-time salary
+2026-05-08,Expense,82.5,Health,UPI,Medicine
+2026-05-09,Expense,455.78,Travel,Bank Transfer,Trip expense
+2026-05-09,Expense,179.36,Transport,Credit Card,Bus fare
+2026-05-09,Expense,462.13,Rent,Credit Card,Room rent
+2026-05-09,Expense,726.22,Food,UPI,Snacks
+2026-05-10,Income,2541.39,Freelance,Cash,Design work
+2026-05-10,Expense,339.14,Food,Bank Transfer,Breakfast
+2026-05-11,Income,10089.36,Salary,Debit Card,Part-time salary
+2026-05-11,Income,25026.33,Bonus,Bank Transfer,Festival bonus
+2026-05-11,Income,7542.34,Allowance,Credit Card,Weekly allowance
+2026-05-11,Income,10054.08,Bonus,UPI,Performance bonus
+2026-05-12,Expense,223.6,Shopping,Cash,Personal items
+2026-05-12,Expense,132.8,Education,Debit Card,Books
+2026-05-12,Expense,324.45,Travel,UPI,Hotel booking
+2026-05-12,Expense,1227.99,Education,Cash,Course fee
+2026-05-13,Expense,2521.05,Food,Debit Card,Dinner
+2026-05-13,Expense,4034.46,Shopping,Debit Card,Clothes
+2026-05-14,Income,20011.07,Allowance,Cash,Monthly allowance
+2026-05-14,Expense,2526.06,Health,Credit Card,Checkup
+2026-05-14,Expense,283.58,Groceries,Credit Card,Milk and bread
+2026-05-14,Expense,930.43,Shopping,Cash,Clothes
+2026-05-14,Expense,157.36,Education,UPI,Stationery
+2026-05-15,Income,10055.08,Salary,Credit Card,Monthly salary
+2026-05-16,Expense,210.46,Travel,Bank Transfer,Hotel booking
+2026-05-16,Income,25038.47,Gift,Debit Card,Birthday gift
+2026-05-17,Income,1082.67,Freelance,Bank Transfer,Design work
+2026-05-17,Expense,95.61,Transport,Bank Transfer,Bus fare
+2026-05-17,Income,5081.91,Freelance,Debit Card,Design work
+2026-05-18,Income,7548.45,Other Income,Credit Card,Refund received
+2026-05-18,Expense,4018.31,Health,Credit Card,Pharmacy
+2026-05-18,Expense,117.42,Rent,Credit Card,Monthly rent
+2026-05-18,Expense,919.59,Entertainment,Debit Card,Subscription
+2026-05-18,Expense,470.21,Education,Credit Card,Course fee
+2026-05-19,Expense,260.1,Shopping,UPI,Online purchase
+2026-05-20,Income,2587.09,Gift,Credit Card,Family gift
+2026-05-20,Expense,135.87,Bills,Debit Card,Mobile recharge
+2026-05-20,Expense,260.58,Groceries,Credit Card,Milk and bread
+2026-05-20,Expense,63.61,Travel,Bank Transfer,Cab fare
+2026-05-21,Income,1038.22,Other Income,Debit Card,Refund received
+2026-05-21,Income,2569.97,Salary,Bank Transfer,Part-time salary
+2026-05-21,Income,10036.26,Other Income,Debit Card,Cashback
+2026-05-21,Expense,78.86,Rent,Bank Transfer,Room rent
+2026-05-21,Expense,502.17,Bills,Credit Card,Internet bill
+2026-05-21,Expense,1837.49,Health,Bank Transfer,Medicine
+2026-05-22,Expense,187.36,Entertainment,UPI,Games
+2026-05-22,Expense,320.59,Bills,UPI,Mobile recharge
+2026-05-22,Income,20014.02,Freelance,Bank Transfer,Design work
+2026-05-22,Income,10066.51,Freelance,UPI,Project payment
+2026-05-23,Income,10097.48,Allowance,Bank Transfer,Weekly allowance
+2026-05-23,Expense,505.32,Entertainment,Bank Transfer,Subscription
+2026-05-24,Income,20034.85,Allowance,Bank Transfer,Weekly allowance
+2026-05-24,Expense,142.57,Bills,UPI,Internet bill
+2026-05-25,Income,10046.73,Allowance,Credit Card,Weekly allowance
+2026-05-25,Expense,1231.82,Transport,Bank Transfer,Fuel
+2026-05-26,Expense,1215.27,Transport,Debit Card,Fuel
+2026-05-26,Income,2591.24,Allowance,Credit Card,Monthly allowance
+2026-05-26,Expense,728.62,Bills,UPI,Electricity bill
+2026-05-26,Income,5027.67,Gift,Bank Transfer,Birthday gift
+2026-05-27,Expense,157.16,Rent,UPI,Room rent
+2026-05-27,Expense,1847.76,Shopping,UPI,Clothes
+2026-05-28,Expense,179.01,Groceries,Debit Card,Milk and bread
+2026-05-28,Expense,710.76,Bills,UPI,Mobile recharge
+2026-05-29,Expense,487.68,Travel,Debit Card,Trip expense
+2026-05-29,Income,5060.43,Gift,Cash,Family gift
+2026-05-30,Expense,252.14,Shopping,Bank Transfer,Online purchase
+2026-05-30,Expense,207.35,Health,Cash,Pharmacy
+2026-05-31,Expense,54.86,Rent,UPI,Monthly rent
+2026-05-31,Expense,1819.07,Travel,Bank Transfer,Trip expense
+2026-05-31,Expense,198.14,Bills,Credit Card,Internet bill
+2026-05-31,Expense,341.53,Travel,Cash,Cab fare
+2026-06-01,Expense,504.85,Food,UPI,Breakfast
+2026-06-03,Income,20012.59,Bonus,Cash,Performance bonus
+2026-06-03,Expense,495.12,Entertainment,UPI,Games
+2026-06-03,Income,7560.73,Allowance,UPI,Weekly allowance
+2026-06-03,Expense,1804.68,Rent,Cash,Monthly rent
+2026-06-04,Income,7503.51,Other Income,Cash,Refund received
+2026-06-04,Expense,1235.29,Travel,UPI,Trip expense
+2026-06-04,Expense,911.45,Health,Debit Card,Pharmacy
+2026-06-04,Expense,728.43,Health,UPI,Pharmacy
+2026-06-05,Expense,1231.08,Bills,UPI,Internet bill
+2026-06-06,Expense,242.52,Food,Cash,Dinner
+2026-06-06,Expense,196.21,Education,UPI,Stationery
+2026-06-06,Expense,932.22,Entertainment,Cash,Games
+2026-06-06,Expense,4017.14,Groceries,UPI,Milk and bread
+2026-06-06,Income,1054.38,Salary,Cash,Part-time salary
+2026-06-07,Expense,453.76,Travel,Bank Transfer,Cab fare
+2026-06-07,Expense,97.26,Entertainment,UPI,Movie
+2026-06-07,Income,7577.68,Gift,UPI,Family gift
+2026-06-08,Expense,903.19,Health,Bank Transfer,Checkup
+2026-06-08,Expense,906.34,Health,Cash,Pharmacy
+2026-06-08,Expense,94.01,Rent,Credit Card,Monthly rent
+2026-06-09,Expense,1826.9,Entertainment,Debit Card,Subscription
+2026-06-09,Expense,84.59,Rent,Bank Transfer,Monthly rent
+2026-06-09,Expense,460.73,Health,Bank Transfer,Checkup
+2026-06-09,Expense,474.72,Food,UPI,Snacks
+2026-06-09,Expense,747.51,Bills,Debit Card,Internet bill
+2026-06-10,Expense,1200.51,Groceries,Bank Transfer,Monthly groceries
+2026-06-10,Expense,4042.18,Health,Bank Transfer,Pharmacy
+2026-06-10,Expense,120.21,Health,Cash,Medicine
+2026-06-10,Expense,251.16,Entertainment,Credit Card,Subscription
+2026-06-11,Expense,343.25,Travel,Cash,Cab fare
+2026-06-12,Expense,1843.25,Health,Bank Transfer,Checkup
+2026-06-12,Expense,1201.04,Health,Debit Card,Medicine
+2026-06-12,Income,7594.07,Allowance,Debit Card,Weekly allowance
+2026-06-13,Expense,148.01,Education,Cash,Books
+2026-06-14,Expense,87.04,Health,UPI,Medicine
+2026-06-16,Expense,193.11,Bills,Debit Card,Mobile recharge
+2026-06-16,Expense,112.05,Food,Bank Transfer,Snacks
+2026-06-17,Expense,341.22,Food,Credit Card,Snacks
+2026-06-17,Expense,97.92,Transport,UPI,Train fare
+2026-06-17,Expense,1226.02,Bills,Cash,Internet bill
+2026-06-18,Expense,2522.52,Groceries,Cash,Milk and bread
+2026-06-18,Income,5092.93,Allowance,Bank Transfer,Monthly allowance
+2026-06-18,Expense,939.65,Groceries,Cash,Vegetables
+2026-06-19,Expense,721.46,Food,UPI,Snacks
+2026-06-19,Expense,227.23,Shopping,Credit Card,Clothes
+2026-06-19,Expense,1846.88,Groceries,Credit Card,Milk and bread
+2026-06-19,Expense,4018.11,Shopping,Debit Card,Clothes
+2026-06-19,Expense,504.04,Shopping,Credit Card,Personal items
+2026-06-19,Income,4081.93,Other Income,Cash,Refund received
+2026-06-21,Expense,4023.52,Shopping,Debit Card,Online purchase
+2026-06-21,Expense,119.66,Travel,Bank Transfer,Hotel booking
+2026-06-21,Expense,2525.89,Transport,UPI,Bus fare
+2026-06-21,Expense,83.23,Education,Cash,Course fee
+2026-06-21,Expense,720.88,Groceries,UPI,Vegetables
+2026-06-22,Expense,923.47,Food,Debit Card,Lunch
+2026-06-22,Expense,727.08,Bills,Cash,Internet bill
+2026-06-22,Income,5029.52,Salary,Cash,Part-time salary
+2026-06-23,Expense,738.48,Groceries,Bank Transfer,Milk and bread
+2026-06-23,Expense,138.28,Education,Credit Card,Books
+2026-06-24,Expense,344.66,Shopping,UPI,Personal items
+2026-06-25,Expense,504.72,Food,Cash,Lunch
+2026-06-25,Income,1039.31,Salary,Debit Card,Monthly salary
+2026-06-26,Expense,706.95,Food,Debit Card,Breakfast
+2026-06-27,Expense,1804.96,Food,Cash,Dinner
+2026-06-27,Expense,546.91,Rent,UPI,Room rent
+2026-06-27,Income,20062.14,Other Income,Bank Transfer,Cashback
+2026-06-28,Expense,256.57,Entertainment,Credit Card,Subscription
+2026-06-28,Expense,262.75,Travel,UPI,Hotel booking
+2026-06-28,Income,7588.93,Bonus,Debit Card,Performance bonus
+2026-06-29,Income,10092.72,Other Income,Cash,Refund received
+2026-06-29,Expense,179.49,Education,Debit Card,Books
+2026-06-29,Income,2560.27,Other Income,Debit Card,Cashback
+2026-06-29,Expense,4003.64,Education,Bank Transfer,Course fee
+2026-06-29,Expense,1242.85,Travel,Debit Card,Hotel booking
+2026-06-30,Income,25071.99,Allowance,Credit Card,Monthly allowance
+2026-06-30,Expense,103.99,Education,Credit Card,Books
+2026-06-30,Expense,509.41,Bills,Bank Transfer,Electricity bill
+2026-06-30,Expense,2524.75,Groceries,Debit Card,Milk and bread
+2026-06-30,Income,15024.43,Other Income,UPI,Cashback
+2026-06-30,Income,4081.98,Salary,Cash,Part-time salary
+2026-07-01,Expense,2548.06,Education,UPI,Stationery
+2026-07-01,Income,10080.65,Salary,Cash,Monthly salary
+2026-07-02,Income,20005.0,Salary,Bank Transfer,Part-time salary
+2026-07-02,Expense,486.09,Food,UPI,Dinner
+2026-07-02,Expense,233.94,Transport,Bank Transfer,Fuel
+2026-07-02,Income,7554.56,Allowance,Credit Card,Monthly allowance
+2026-07-03,Expense,114.85,Health,UPI,Pharmacy
+2026-07-03,Expense,1818.58,Shopping,Debit Card,Personal items
+2026-07-03,Expense,2515.35,Travel,Credit Card,Cab fare
+2026-07-03,Expense,93.83,Food,Cash,Lunch
+2026-07-03,Expense,223.53,Bills,Debit Card,Internet bill
+2026-07-04,Income,4041.87,Gift,Credit Card,Family gift
+2026-07-05,Expense,169.67,Shopping,Cash,Online purchase
+2026-07-05,Expense,280.12,Travel,UPI,Hotel booking
+2026-07-06,Income,7541.25,Freelance,Credit Card,Project payment
+2026-07-07,Expense,2503.33,Education,Credit Card,Course fee
+2026-07-07,Expense,173.99,Entertainment,Cash,Movie
+2026-07-07,Expense,286.03,Entertainment,Credit Card,Subscription
+2026-07-07,Expense,543.15,Bills,Cash,Internet bill
+2026-07-07,Expense,232.84,Shopping,Cash,Personal items
+2026-07-08,Expense,282.62,Bills,Credit Card,Electricity bill
+2026-07-08,Income,25032.04,Gift,Credit Card,Family gift
+2026-07-08,Income,10027.92,Other Income,UPI,Refund received
+2026-07-08,Expense,1220.35,Entertainment,Credit Card,Games
+2026-07-08,Expense,1218.78,Groceries,Debit Card,Monthly groceries
+2026-07-09,Income,7589.02,Gift,Debit Card,Birthday gift
+2026-07-09,Expense,4004.02,Bills,Credit Card,Mobile recharge
+2026-07-09,Expense,4026.49,Travel,UPI,Trip expense
+2026-07-11,Expense,106.33,Entertainment,Credit Card,Movie
+2026-07-11,Expense,4010.24,Health,Bank Transfer,Checkup
+2026-07-11,Expense,4001.79,Food,Bank Transfer,Dinner
+2026-07-11,Expense,4011.65,Education,Credit Card,Books
+2026-07-12,Expense,116.7,Transport,Bank Transfer,Auto fare
+2026-07-12,Income,25032.48,Other Income,UPI,Cashback
+2026-07-12,Expense,1244.63,Travel,Credit Card,Hotel booking
+2026-07-12,Expense,318.65,Shopping,Bank Transfer,Online purchase
+2026-07-12,Income,4090.94,Allowance,UPI,Monthly allowance
+2026-07-12,Expense,230.22,Transport,UPI,Auto fare
+2026-07-13,Income,15042.18,Allowance,UPI,Monthly allowance
+2026-07-13,Income,2520.71,Allowance,Debit Card,Monthly allowance
+2026-07-13,Expense,150.53,Groceries,Credit Card,Monthly groceries
+2026-07-13,Income,10038.6,Gift,Bank Transfer,Birthday gift
+2026-07-13,Income,1054.61,Gift,Cash,Family gift
+2026-07-14,Income,2557.08,Salary,Credit Card,Monthly salary
+2026-07-14,Expense,2506.09,Bills,Cash,Electricity bill
+2026-07-14,Income,10083.72,Salary,Cash,Part-time salary
+2026-07-14,Expense,218.56,Bills,Debit Card,Internet bill
+2026-07-15,Income,20085.15,Salary,Debit Card,Monthly salary
+2026-07-15,Expense,2534.43,Entertainment,Bank Transfer,Subscription
+2026-07-15,Expense,1230.93,Food,Cash,Breakfast
+2026-07-15,Expense,531.08,Food,Credit Card,Breakfast
+2026-07-15,Income,5014.67,Other Income,Debit Card,Cashback
+2026-07-15,Expense,4026.25,Health,Credit Card,Pharmacy
+2026-07-16,Expense,4014.91,Shopping,Cash,Online purchase
+2026-07-16,Expense,486.73,Food,Bank Transfer,Snacks
+2026-07-18,Expense,311.04,Groceries,Cash,Milk and bread
+2026-07-19,Expense,258.76,Travel,Credit Card,Trip expense
+2026-07-19,Expense,70.91,Groceries,Credit Card,Milk and bread
+2026-07-19,Expense,95.13,Entertainment,UPI,Movie
+2026-07-19,Income,5034.96,Freelance,Credit Card,Design work
+2026-07-20,Expense,121.61,Entertainment,Debit Card,Movie
+2026-07-20,Expense,919.52,Groceries,Bank Transfer,Vegetables
+2026-07-21,Income,4054.7,Bonus,Bank Transfer,Performance bonus
+2026-07-21,Expense,4033.13,Food,Debit Card,Breakfast
+2026-07-22,Expense,4046.94,Shopping,Cash,Personal items
+2026-07-22,Expense,160.1,Rent,Bank Transfer,Room rent
+2026-07-22,Expense,4007.93,Entertainment,UPI,Games
+2026-07-22,Expense,548.74,Health,UPI,Medicine
+2026-07-22,Expense,460.04,Travel,Cash,Trip expense
+2026-07-23,Income,15085.45,Gift,Debit Card,Family gift
+2026-07-23,Expense,165.11,Rent,Bank Transfer,Monthly rent
+2026-07-24,Expense,540.22,Shopping,Debit Card,Online purchase
+2026-07-25,Income,10084.72,Other Income,Bank Transfer,Refund received
+2026-07-25,Expense,118.32,Transport,UPI,Bus fare
+2026-07-25,Expense,265.39,Health,Bank Transfer,Medicine
+2026-07-25,Income,10061.71,Freelance,Credit Card,Design work
+2026-07-25,Expense,233.19,Travel,Bank Transfer,Hotel booking
+2026-07-26,Expense,59.87,Food,Bank Transfer,Lunch
+2026-07-26,Expense,206.92,Rent,Debit Card,Room rent
+2026-07-26,Expense,206.34,Health,Bank Transfer,Checkup
+2026-07-27,Expense,107.49,Travel,Cash,Trip expense
+2026-07-27,Expense,2512.39,Travel,Bank Transfer,Trip expense
+2026-07-27,Expense,128.07,Health,UPI,Medicine
+2026-07-27,Expense,305.02,Education,Debit Card,Stationery
+2026-07-27,Income,25036.5,Other Income,Credit Card,Cashback
+2026-07-28,Expense,322.48,Transport,Bank Transfer,Auto fare
+2026-07-28,Expense,4037.41,Groceries,Debit Card,Milk and bread
+2026-07-28,Expense,252.66,Education,Bank Transfer,Course fee
+2026-07-28,Income,15072.37,Bonus,Debit Card,Festival bonus
+2026-07-29,Expense,96.54,Transport,UPI,Fuel
+2026-07-29,Expense,4008.49,Shopping,Credit Card,Online purchase
+2026-07-29,Expense,2538.59,Health,Debit Card,Pharmacy
+2026-07-30,Expense,343.33,Transport,Debit Card,Auto fare
+2026-07-30,Expense,1248.91,Entertainment,Bank Transfer,Subscription
+2026-07-30,Income,2587.91,Freelance,UPI,Project payment
+2026-07-30,Expense,91.98,Travel,UPI,Hotel booking
+2026-07-31,Expense,497.63,Shopping,Bank Transfer,Clothes
+2026-07-31,Expense,4011.82,Shopping,Credit Card,Personal items
+2026-07-31,Expense,722.54,Groceries,Debit Card,Monthly groceries
+2026-07-31,Expense,274.97,Groceries,Cash,Vegetables
+2026-07-31,Expense,1846.65,Bills,UPI,Internet bill
+2026-07-31,Expense,723.14,Health,Credit Card,Pharmacy
+2026-08-01,Expense,1207.94,Transport,UPI,Fuel
+2026-08-02,Expense,131.89,Health,Debit Card,Medicine
+2026-08-03,Income,20040.78,Gift,UPI,Birthday gift
+2026-08-03,Expense,103.92,Shopping,Bank Transfer,Clothes
+2026-08-03,Expense,2535.16,Shopping,Bank Transfer,Online purchase
+2026-08-03,Expense,253.02,Shopping,UPI,Personal items
+2026-08-04,Income,1008.41,Allowance,UPI,Monthly allowance
+2026-08-04,Expense,231.42,Food,Credit Card,Lunch
+2026-08-04,Expense,103.8,Shopping,Credit Card,Personal items
+2026-08-04,Expense,746.42,Travel,Debit Card,Trip expense
+2026-08-05,Expense,74.88,Food,Debit Card,Dinner
+2026-08-05,Income,10080.92,Allowance,Cash,Monthly allowance
+2026-08-06,Expense,257.83,Rent,Bank Transfer,Room rent
+2026-08-06,Expense,108.07,Bills,Cash,Internet bill
+2026-08-07,Expense,314.74,Transport,Debit Card,Fuel
+2026-08-07,Expense,2531.24,Health,Debit Card,Checkup
+2026-08-08,Expense,224.47,Bills,Credit Card,Mobile recharge
+2026-08-08,Income,2538.13,Other Income,Credit Card,Cashback
+2026-08-09,Income,4012.29,Other Income,UPI,Refund received
+2026-08-09,Expense,460.63,Shopping,Cash,Online purchase
+2026-08-10,Expense,922.51,Food,Cash,Snacks
+2026-08-10,Income,1078.43,Other Income,Debit Card,Cashback
+2026-08-10,Expense,171.0,Food,Cash,Dinner
+2026-08-10,Expense,82.35,Education,Cash,Course fee
+2026-08-11,Expense,285.52,Travel,Cash,Trip expense
+2026-08-11,Income,2501.32,Bonus,Debit Card,Festival bonus
+2026-08-12,Expense,51.47,Food,Bank Transfer,Dinner
+2026-08-13,Expense,143.86,Health,UPI,Checkup
+2026-08-13,Expense,713.49,Food,Debit Card,Snacks
+2026-08-13,Expense,170.24,Groceries,UPI,Monthly groceries
+2026-08-13,Income,7590.82,Bonus,Cash,Performance bonus
+2026-08-14,Expense,719.45,Shopping,Debit Card,Online purchase
+2026-08-14,Expense,331.67,Food,Credit Card,Lunch
+2026-08-14,Expense,159.13,Entertainment,Bank Transfer,Movie
+2026-08-14,Expense,98.15,Shopping,Debit Card,Clothes
+2026-08-14,Expense,717.59,Food,Debit Card,Dinner
+2026-08-15,Expense,478.27,Shopping,Debit Card,Personal items
+2026-08-15,Expense,122.56,Food,Debit Card,Breakfast
+2026-08-16,Expense,98.34,Education,UPI,Course fee
+2026-08-16,Expense,315.49,Shopping,Debit Card,Clothes
+2026-08-16,Expense,100.84,Food,Cash,Snacks
+2026-08-16,Expense,485.88,Rent,Credit Card,Monthly rent
+2026-08-17,Expense,491.33,Food,Debit Card,Lunch
+2026-08-17,Expense,86.52,Bills,Cash,Mobile recharge
+2026-08-17,Income,4045.35,Salary,Debit Card,Part-time salary
+2026-08-18,Expense,287.79,Education,Bank Transfer,Course fee
+2026-08-19,Income,4066.78,Allowance,Bank Transfer,Weekly allowance
+2026-08-19,Expense,515.76,Rent,Debit Card,Room rent
+2026-08-19,Expense,52.32,Transport,Credit Card,Auto fare
+2026-08-20,Expense,4013.29,Shopping,Debit Card,Personal items
+2026-08-21,Expense,704.7,Groceries,Bank Transfer,Milk and bread
+2026-08-21,Expense,1838.78,Rent,UPI,Monthly rent
+2026-08-22,Expense,267.16,Shopping,Credit Card,Personal items
+2026-08-22,Expense,927.52,Education,Bank Transfer,Course fee
+2026-08-22,Expense,936.21,Groceries,UPI,Monthly groceries
+2026-08-22,Expense,912.14,Health,UPI,Checkup
+2026-08-22,Expense,487.07,Food,Cash,Snacks
+2026-08-22,Expense,76.74,Entertainment,Credit Card,Games
+2026-08-23,Expense,4021.92,Rent,Cash,Monthly rent
+2026-08-23,Expense,245.76,Entertainment,Debit Card,Movie
+2026-08-23,Expense,259.48,Bills,Credit Card,Internet bill
+2026-08-24,Expense,283.18,Entertainment,Debit Card,Subscription
+2026-08-24,Expense,77.92,Transport,Debit Card,Bus fare
+2026-08-25,Expense,1236.85,Education,Cash,Stationery
+2026-08-25,Expense,940.6,Bills,Debit Card,Mobile recharge
+2026-08-26,Income,5046.78,Other Income,Credit Card,Refund received
+2026-08-26,Expense,57.58,Health,Bank Transfer,Checkup
+2026-08-27,Income,25033.53,Gift,Debit Card,Birthday gift
+2026-08-28,Income,10039.91,Gift,Bank Transfer,Birthday gift
+2026-08-28,Expense,291.15,Entertainment,UPI,Games
+2026-08-29,Expense,98.99,Entertainment,Debit Card,Subscription
+2026-08-30,Expense,465.08,Food,Bank Transfer,Dinner
+2026-08-30,Expense,154.69,Transport,UPI,Train fare
+2026-08-31,Expense,308.26,Rent,UPI,Room rent
+2026-09-01,Income,4018.97,Freelance,Cash,Project payment
+2026-09-01,Expense,2529.76,Transport,UPI,Fuel
+2026-09-01,Expense,532.51,Shopping,UPI,Online purchase
+2026-09-02,Expense,145.43,Rent,Bank Transfer,Monthly rent
+2026-09-03,Expense,289.73,Health,Bank Transfer,Pharmacy
+2026-09-03,Expense,73.32,Education,Debit Card,Books
+2026-09-03,Income,15038.83,Gift,Debit Card,Birthday gift
+2026-09-03,Expense,1846.22,Travel,Bank Transfer,Trip expense
+2026-09-04,Income,1009.92,Bonus,Credit Card,Festival bonus
+2026-09-04,Expense,133.78,Bills,Credit Card,Internet bill
+2026-09-04,Expense,67.43,Groceries,Credit Card,Monthly groceries
+2026-09-04,Expense,712.17,Entertainment,UPI,Games
+2026-09-04,Income,25021.58,Allowance,Bank Transfer,Monthly allowance
+2026-09-04,Expense,2542.65,Transport,Cash,Fuel
+2026-09-04,Expense,52.79,Travel,UPI,Trip expense
+2026-09-05,Expense,4026.29,Transport,Bank Transfer,Fuel
+2026-09-05,Expense,98.48,Travel,UPI,Trip expense
+2026-09-06,Expense,471.75,Food,Cash,Lunch
+2026-09-06,Expense,73.83,Rent,UPI,Room rent
+2026-09-06,Expense,1825.75,Groceries,Debit Card,Vegetables
+2026-09-06,Expense,239.54,Groceries,Bank Transfer,Vegetables
+2026-09-06,Expense,119.37,Education,UPI,Course fee
+2026-09-06,Expense,1214.75,Transport,UPI,Train fare
+2026-09-07,Expense,74.97,Groceries,Credit Card,Milk and bread
+2026-09-07,Expense,254.77,Rent,UPI,Monthly rent
+2026-09-07,Income,25045.84,Other Income,Credit Card,Cashback
+2026-09-07,Expense,4003.12,Transport,Credit Card,Fuel
+2026-09-08,Income,5060.61,Other Income,Credit Card,Refund received
+2026-09-09,Expense,747.92,Rent,Bank Transfer,Monthly rent
+2026-09-10,Expense,1827.34,Education,Cash,Stationery
+2026-09-10,Expense,455.92,Travel,Credit Card,Cab fare
+2026-09-10,Income,4001.15,Allowance,Bank Transfer,Weekly allowance
+2026-09-10,Expense,58.31,Travel,Credit Card,Trip expense
+2026-09-11,Income,7544.47,Allowance,Cash,Weekly allowance
+2026-09-11,Income,10089.86,Gift,Cash,Family gift
+2026-09-11,Income,5017.77,Gift,Debit Card,Birthday gift
+2026-09-11,Income,2520.21,Salary,Debit Card,Part-time salary
+2026-09-12,Expense,103.42,Entertainment,Bank Transfer,Movie
+2026-09-12,Income,20006.78,Gift,Debit Card,Birthday gift
+2026-09-12,Income,5002.38,Salary,Debit Card,Part-time salary
+2026-09-13,Income,5015.95,Other Income,Debit Card,Cashback
+2026-09-13,Expense,711.99,Education,Debit Card,Course fee
+2026-09-13,Expense,2503.92,Bills,Bank Transfer,Mobile recharge
+2026-09-14,Income,4069.15,Gift,Credit Card,Family gift
+2026-09-14,Expense,932.01,Entertainment,Debit Card,Games
+2026-09-14,Income,15041.32,Salary,Cash,Part-time salary
+2026-09-14,Expense,153.93,Food,Credit Card,Lunch
+2026-09-15,Expense,316.52,Entertainment,Debit Card,Movie
+2026-09-16,Income,7512.82,Salary,Bank Transfer,Part-time salary
+2026-09-16,Expense,1231.33,Education,UPI,Stationery
+2026-09-17,Expense,2537.08,Entertainment,Credit Card,Games
+2026-09-17,Expense,502.47,Travel,Cash,Trip expense
+2026-09-17,Expense,163.82,Rent,UPI,Room rent
+2026-09-17,Expense,197.39,Health,Bank Transfer,Checkup
+2026-09-17,Expense,321.78,Bills,Bank Transfer,Electricity bill
+2026-09-18,Expense,1221.31,Shopping,Bank Transfer,Clothes
+2026-09-18,Income,2517.29,Gift,UPI,Birthday gift
+2026-09-19,Income,7548.77,Allowance,Cash,Weekly allowance
+2026-09-19,Expense,281.49,Shopping,UPI,Personal items
+2026-09-19,Income,20079.84,Gift,UPI,Birthday gift
+2026-09-19,Expense,129.32,Food,Bank Transfer,Dinner
+2026-09-19,Expense,100.35,Food,Bank Transfer,Lunch
+2026-09-21,Expense,1843.49,Groceries,Bank Transfer,Milk and bread
+2026-09-21,Expense,295.5,Shopping,Credit Card,Personal items
+2026-09-21,Expense,476.8,Entertainment,Cash,Subscription
+2026-09-22,Expense,286.63,Bills,UPI,Electricity bill
+2026-09-22,Expense,2536.51,Transport,Bank Transfer,Auto fare
+2026-09-22,Expense,947.0,Entertainment,Cash,Subscription
+2026-09-22,Expense,1813.25,Rent,UPI,Room rent
+2026-09-22,Income,20012.54,Gift,UPI,Family gift
+2026-09-23,Income,5039.5,Bonus,Cash,Performance bonus
+2026-09-24,Income,5055.68,Gift,Credit Card,Birthday gift
+2026-09-24,Expense,2505.94,Bills,Bank Transfer,Mobile recharge
+2026-09-24,Expense,741.61,Bills,Debit Card,Electricity bill
+2026-09-26,Expense,158.24,Travel,Credit Card,Cab fare
+2026-09-26,Expense,234.57,Entertainment,Credit Card,Subscription
+2026-09-26,Expense,940.03,Entertainment,Debit Card,Subscription
+2026-09-27,Expense,323.0,Shopping,Bank Transfer,Online purchase
+2026-09-27,Expense,2546.34,Entertainment,Cash,Movie
+2026-09-27,Income,1004.26,Bonus,Cash,Performance bonus
+2026-09-28,Expense,2523.52,Bills,Cash,Mobile recharge
+2026-09-28,Income,5002.93,Freelance,Credit Card,Project payment
+2026-09-28,Expense,502.89,Education,Credit Card,Books
+2026-09-28,Income,15080.66,Gift,Credit Card,Birthday gift
+2026-09-28,Expense,534.62,Food,Bank Transfer,Breakfast
+2026-09-29,Expense,158.95,Food,Credit Card,Dinner
+2026-09-29,Income,20021.39,Freelance,Cash,Project payment
+2026-09-30,Expense,1800.33,Food,Cash,Snacks
+2026-09-30,Expense,705.85,Rent,Debit Card,Monthly rent
+2026-09-30,Expense,319.1,Transport,Debit Card,Train fare
+2026-09-30,Expense,1229.77,Health,Bank Transfer,Pharmacy
+2026-10-01,Expense,126.81,Food,UPI,Lunch
+2026-10-01,Income,5089.11,Freelance,Credit Card,Design work
+2026-10-01,Income,5055.05,Gift,UPI,Family gift
+2026-10-02,Expense,526.19,Travel,Debit Card,Cab fare
+2026-10-02,Expense,281.5,Education,Bank Transfer,Stationery
+2026-10-02,Expense,1242.82,Health,UPI,Checkup
+2026-10-02,Expense,2530.41,Transport,Credit Card,Bus fare
+2026-10-03,Expense,127.26,Groceries,Credit Card,Monthly groceries
+2026-10-03,Expense,451.54,Entertainment,UPI,Movie
+2026-10-03,Expense,523.49,Transport,Cash,Fuel
+2026-10-04,Expense,183.87,Food,Debit Card,Snacks
+2026-10-04,Income,1048.53,Gift,Bank Transfer,Birthday gift
+2026-10-04,Expense,454.04,Shopping,Cash,Online purchase
+2026-10-04,Income,10055.03,Bonus,Debit Card,Performance bonus
+2026-10-05,Income,4092.16,Salary,UPI,Monthly salary
+2026-10-05,Expense,119.05,Shopping,UPI,Clothes
+2026-10-05,Expense,160.84,Health,Credit Card,Checkup
+2026-10-05,Expense,1230.92,Groceries,UPI,Milk and bread
+2026-10-05,Expense,500.51,Entertainment,Credit Card,Movie
+2026-10-06,Expense,1223.48,Transport,UPI,Train fare
+2026-10-07,Expense,1847.25,Food,UPI,Snacks
+2026-10-07,Expense,536.09,Food,UPI,Lunch
+2026-10-07,Expense,226.37,Travel,Debit Card,Cab fare
+2026-10-07,Expense,152.78,Rent,UPI,Monthly rent
+2026-10-07,Expense,218.71,Transport,Cash,Auto fare
+2026-10-08,Expense,1847.46,Food,Debit Card,Breakfast
+2026-10-08,Expense,268.63,Entertainment,Debit Card,Subscription
+2026-10-08,Expense,267.4,Food,UPI,Lunch
+2026-10-09,Expense,158.84,Food,Bank Transfer,Breakfast
+2026-10-09,Expense,1803.78,Food,Cash,Dinner
+2026-10-09,Expense,218.0,Travel,UPI,Hotel booking
+2026-10-09,Expense,88.86,Transport,Credit Card,Fuel
+2026-10-10,Expense,260.49,Shopping,UPI,Clothes
+2026-10-10,Income,5006.29,Allowance,Cash,Monthly allowance
+2026-10-11,Income,15000.9,Bonus,Debit Card,Performance bonus
+2026-10-11,Expense,4030.96,Rent,Debit Card,Monthly rent
+2026-10-11,Expense,1806.94,Health,Credit Card,Checkup
+2026-10-12,Expense,264.5,Transport,Cash,Fuel
+2026-10-12,Income,4069.02,Allowance,Credit Card,Weekly allowance
+2026-10-13,Expense,331.04,Bills,Debit Card,Electricity bill
+2026-10-13,Expense,308.05,Education,Debit Card,Stationery
+2026-10-14,Expense,478.98,Groceries,Cash,Milk and bread
+2026-10-14,Expense,1846.01,Education,UPI,Course fee
+2026-10-14,Expense,151.32,Rent,Cash,Monthly rent
+2026-10-14,Expense,715.01,Entertainment,UPI,Games
+2026-10-14,Expense,83.2,Transport,UPI,Train fare
+2026-10-14,Expense,298.01,Shopping,Cash,Online purchase
+2026-10-15,Expense,1241.17,Education,Debit Card,Books
+2026-10-15,Expense,493.49,Rent,UPI,Monthly rent
+2026-10-15,Expense,281.7,Entertainment,Cash,Movie
+2026-10-15,Expense,293.46,Education,UPI,Books
+2026-10-15,Expense,274.43,Rent,UPI,Monthly rent
+2026-10-15,Expense,743.71,Entertainment,Credit Card,Subscription
+2026-10-15,Expense,303.98,Groceries,UPI,Vegetables
+2026-10-16,Expense,268.39,Shopping,Cash,Online purchase
+2026-10-16,Income,25070.44,Allowance,UPI,Weekly allowance
+2026-10-16,Income,25043.06,Freelance,Cash,Project payment
+2026-10-16,Expense,179.0,Entertainment,Cash,Subscription
+2026-10-16,Income,4061.9,Allowance,Cash,Monthly allowance
+2026-10-17,Expense,1818.06,Health,Debit Card,Pharmacy
+2026-10-17,Expense,4019.02,Groceries,Credit Card,Milk and bread
+2026-10-18,Expense,530.11,Entertainment,Credit Card,Subscription
+2026-10-18,Expense,1236.38,Food,Debit Card,Breakfast
+2026-10-18,Expense,741.55,Education,Credit Card,Books
+2026-10-19,Expense,81.86,Transport,UPI,Fuel
+2026-10-21,Expense,124.55,Rent,Credit Card,Room rent
+2026-10-22,Expense,1236.51,Travel,Cash,Cab fare
+2026-10-22,Expense,2533.95,Shopping,Cash,Online purchase
+2026-10-22,Expense,545.33,Travel,UPI,Hotel booking
+2026-10-22,Expense,1213.54,Rent,Bank Transfer,Monthly rent
+2026-10-23,Expense,730.82,Entertainment,UPI,Subscription
+2026-10-23,Income,4096.12,Freelance,UPI,Design work
+2026-10-23,Expense,129.86,Entertainment,Credit Card,Games
+2026-10-23,Expense,102.43,Groceries,Debit Card,Vegetables
+2026-10-23,Expense,238.39,Health,Debit Card,Medicine
+2026-10-24,Income,7588.33,Salary,Debit Card,Monthly salary
+2026-10-24,Expense,724.06,Bills,Debit Card,Mobile recharge
+2026-10-24,Expense,329.99,Health,UPI,Checkup
+2026-10-25,Expense,331.22,Bills,Credit Card,Mobile recharge
+2026-10-25,Expense,175.85,Health,Bank Transfer,Pharmacy
+2026-10-25,Expense,230.27,Groceries,Credit Card,Monthly groceries
+2026-10-26,Income,7550.06,Other Income,Credit Card,Refund received
+2026-10-26,Income,10021.47,Bonus,Bank Transfer,Festival bonus
+2026-10-26,Expense,56.06,Transport,Cash,Fuel
+2026-10-27,Income,15039.12,Allowance,UPI,Monthly allowance
+2026-10-27,Expense,2534.96,Entertainment,Debit Card,Subscription
+2026-10-27,Expense,303.29,Transport,Debit Card,Auto fare
+2026-10-28,Income,10094.67,Bonus,Bank Transfer,Festival bonus
+2026-10-28,Expense,501.17,Groceries,Debit Card,Monthly groceries
+2026-10-28,Expense,167.39,Travel,UPI,Hotel booking
+2026-10-29,Expense,2536.13,Rent,Debit Card,Monthly rent
+2026-10-29,Expense,76.69,Rent,UPI,Monthly rent
+2026-10-29,Expense,285.38,Bills,Cash,Internet bill
+2026-10-30,Income,2563.89,Freelance,Bank Transfer,Project payment
+2026-10-30,Expense,932.38,Food,Debit Card,Snacks
+2026-10-31,Income,5097.36,Bonus,Cash,Festival bonus
+2026-10-31,Expense,85.66,Education,UPI,Stationery
+2026-10-31,Expense,300.9,Shopping,UPI,Online purchase
+2026-10-31,Expense,512.46,Bills,UPI,Electricity bill
+2026-10-31,Expense,2544.26,Shopping,Cash,Clothes
+2026-10-31,Expense,190.74,Food,UPI,Dinner
+2026-11-01,Expense,196.68,Education,Bank Transfer,Books
+2026-11-01,Expense,1202.29,Groceries,UPI,Monthly groceries
+2026-11-01,Expense,287.01,Bills,Bank Transfer,Electricity bill
+2026-11-01,Expense,2521.29,Entertainment,Debit Card,Movie
+2026-11-01,Income,20066.49,Allowance,Cash,Weekly allowance
+2026-11-02,Expense,911.91,Shopping,Debit Card,Online purchase
+2026-11-03,Expense,248.81,Shopping,Debit Card,Online purchase
+2026-11-03,Expense,738.2,Shopping,Cash,Clothes
+2026-11-03,Income,25055.73,Gift,Debit Card,Family gift
+2026-11-04,Expense,177.22,Travel,Bank Transfer,Cab fare
+2026-11-04,Income,4077.53,Gift,Debit Card,Birthday gift
+2026-11-05,Expense,1803.36,Shopping,Cash,Online purchase
+2026-11-05,Income,4040.65,Gift,Credit Card,Birthday gift
+2026-11-05,Expense,291.62,Education,Credit Card,Course fee
+2026-11-05,Expense,4005.77,Transport,Cash,Train fare
+2026-11-05,Expense,519.52,Travel,Credit Card,Trip expense
+2026-11-06,Expense,92.99,Travel,Bank Transfer,Hotel booking
+2026-11-06,Expense,147.58,Entertainment,Cash,Movie
+2026-11-06,Expense,537.73,Food,Credit Card,Dinner
+2026-11-07,Expense,1215.89,Shopping,Bank Transfer,Clothes
+2026-11-07,Income,15040.79,Bonus,Credit Card,Performance bonus
+2026-11-07,Expense,100.57,Travel,Bank Transfer,Cab fare
+2026-11-07,Expense,481.28,Travel,Bank Transfer,Cab fare
+2026-11-07,Expense,1236.26,Rent,Cash,Monthly rent
+2026-11-07,Expense,224.6,Travel,UPI,Trip expense
+2026-11-08,Expense,2510.41,Groceries,Cash,Monthly groceries
+2026-11-09,Expense,319.56,Travel,Credit Card,Cab fare
+2026-11-09,Expense,64.97,Education,UPI,Books
+2026-11-10,Income,4045.56,Freelance,UPI,Design work
+2026-11-10,Income,5064.06,Gift,Credit Card,Birthday gift
+2026-11-10,Expense,1827.64,Rent,Bank Transfer,Room rent
+2026-11-10,Expense,86.86,Groceries,Cash,Vegetables
+2026-11-11,Income,7513.68,Salary,Cash,Part-time salary
+2026-11-11,Expense,184.32,Rent,Bank Transfer,Monthly rent
+2026-11-11,Expense,1831.56,Health,Debit Card,Pharmacy
+2026-11-12,Expense,2507.43,Rent,UPI,Room rent
+2026-11-12,Income,25080.12,Salary,Debit Card,Monthly salary
+2026-11-13,Income,1033.93,Gift,UPI,Family gift
+2026-11-13,Expense,925.28,Education,Cash,Stationery
+2026-11-13,Income,2547.66,Bonus,Debit Card,Festival bonus
+2026-11-13,Expense,275.91,Bills,Bank Transfer,Electricity bill
+2026-11-14,Expense,58.17,Travel,Cash,Hotel booking
+2026-11-15,Expense,147.71,Transport,Bank Transfer,Fuel
+2026-11-15,Expense,4031.6,Shopping,Debit Card,Online purchase
+2026-11-15,Expense,540.28,Health,Debit Card,Checkup
+2026-11-16,Income,25092.77,Gift,Credit Card,Birthday gift
+2026-11-16,Expense,538.74,Health,Debit Card,Pharmacy
+2026-11-16,Income,20054.59,Salary,Debit Card,Part-time salary
+2026-11-17,Expense,924.43,Bills,Bank Transfer,Mobile recharge
+2026-11-17,Expense,303.86,Entertainment,Cash,Subscription
+2026-11-17,Expense,79.58,Education,Debit Card,Books
+2026-11-18,Income,4073.28,Freelance,Debit Card,Project payment
+2026-11-18,Expense,948.78,Rent,UPI,Monthly rent
+2026-11-18,Expense,264.67,Bills,Debit Card,Internet bill
+2026-11-19,Expense,164.18,Education,Credit Card,Books
+2026-11-19,Expense,68.75,Transport,Cash,Fuel
+2026-11-19,Expense,80.77,Transport,Debit Card,Bus fare
+2026-11-20,Expense,1825.55,Health,Debit Card,Checkup
+2026-11-20,Expense,1210.09,Health,Bank Transfer,Checkup
+2026-11-20,Expense,510.58,Food,Debit Card,Breakfast
+2026-11-21,Expense,537.43,Health,Credit Card,Checkup
+2026-11-21,Expense,1218.42,Bills,Credit Card,Electricity bill
+2026-11-21,Expense,80.31,Bills,Bank Transfer,Mobile recharge
+2026-11-21,Expense,1246.13,Transport,UPI,Auto fare
+2026-11-22,Income,7500.73,Gift,Credit Card,Birthday gift
+2026-11-22,Expense,346.85,Rent,UPI,Monthly rent
+2026-11-22,Expense,86.36,Shopping,Cash,Clothes
+2026-11-23,Expense,2529.86,Travel,Credit Card,Cab fare
+2026-11-23,Expense,1236.4,Education,UPI,Stationery
+2026-11-23,Income,25071.03,Gift,Cash,Family gift
+2026-11-24,Income,4091.72,Salary,Credit Card,Part-time salary
+2026-11-24,Expense,238.16,Food,Bank Transfer,Snacks
+2026-11-24,Expense,1225.69,Rent,Cash,Monthly rent
+2026-11-24,Expense,4033.36,Food,Cash,Snacks
+2026-11-27,Expense,1205.48,Transport,UPI,Fuel
+2026-11-27,Income,5009.4,Bonus,Debit Card,Performance bonus
+2026-11-28,Expense,310.73,Travel,Credit Card,Cab fare
+2026-11-28,Expense,915.75,Food,Debit Card,Dinner
+2026-11-28,Expense,911.49,Health,Credit Card,Checkup
+2026-11-28,Expense,241.88,Education,Debit Card,Stationery
+2026-11-29,Expense,1247.39,Bills,UPI,Electricity bill
+2026-11-29,Expense,64.24,Entertainment,UPI,Subscription
+2026-11-29,Expense,911.08,Groceries,Cash,Vegetables
+2026-11-30,Expense,2523.39,Rent,Bank Transfer,Room rent
+2026-11-30,Income,20077.42,Freelance,Cash,Design work
+2026-11-30,Expense,227.1,Travel,Credit Card,Hotel booking
+2026-11-30,Income,15078.84,Other Income,UPI,Cashback
+2026-11-30,Expense,501.31,Entertainment,Credit Card,Movie
+2026-12-01,Expense,1827.88,Food,Credit Card,Lunch
+2026-12-01,Expense,93.82,Rent,Cash,Monthly rent
+2026-12-01,Expense,4007.57,Rent,Bank Transfer,Monthly rent
+2026-12-02,Expense,724.68,Groceries,Bank Transfer,Milk and bread
+2026-12-02,Expense,279.83,Groceries,Credit Card,Vegetables
+2026-12-02,Expense,172.13,Health,Bank Transfer,Checkup
+2026-12-03,Income,20078.97,Other Income,Debit Card,Cashback
+2026-12-03,Expense,2544.6,Education,Debit Card,Course fee
+2026-12-03,Expense,267.89,Shopping,Cash,Personal items
+2026-12-03,Income,5070.89,Freelance,Cash,Design work
+2026-12-03,Income,7555.18,Bonus,Bank Transfer,Performance bonus
+2026-12-04,Expense,1848.31,Education,UPI,Books
+2026-12-04,Expense,456.08,Food,Cash,Lunch
+2026-12-04,Income,5015.02,Gift,Cash,Family gift
+2026-12-04,Expense,1205.77,Education,UPI,Stationery
+2026-12-05,Expense,1845.43,Health,Credit Card,Checkup
+2026-12-05,Expense,100.94,Transport,Bank Transfer,Bus fare
+2026-12-05,Expense,200.54,Entertainment,UPI,Games
+2026-12-05,Expense,291.71,Food,UPI,Dinner
+2026-12-06,Expense,731.23,Entertainment,Credit Card,Movie
+2026-12-06,Expense,247.31,Groceries,Bank Transfer,Monthly groceries
+2026-12-06,Expense,259.83,Bills,Credit Card,Electricity bill
+2026-12-07,Expense,1821.06,Education,Debit Card,Course fee
+2026-12-07,Expense,746.95,Rent,Debit Card,Room rent
+2026-12-07,Expense,915.0,Rent,Debit Card,Monthly rent
+2026-12-07,Expense,80.94,Health,Bank Transfer,Pharmacy
+2026-12-07,Expense,283.51,Health,Bank Transfer,Pharmacy
+2026-12-08,Expense,288.88,Bills,Debit Card,Electricity bill
+2026-12-08,Income,7581.43,Allowance,Credit Card,Monthly allowance
+2026-12-08,Expense,94.99,Entertainment,Bank Transfer,Games
+2026-12-08,Expense,92.35,Transport,UPI,Bus fare
+2026-12-09,Expense,111.9,Education,UPI,Books
+2026-12-09,Income,7544.29,Other Income,Debit Card,Refund received
+2026-12-11,Expense,489.61,Health,Credit Card,Checkup
+2026-12-11,Income,15051.54,Salary,Cash,Part-time salary
